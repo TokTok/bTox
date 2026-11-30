@@ -93,7 +93,8 @@ jobs:
       - uses: LABSN/sound-ci-helpers@v1
       - name: Start the Windows audio service
         if: runner.os == 'Windows'
-        run: net start audiosrv
+        shell: pwsh
+        run: Start-Service audiosrv
       - name: Let desktop apps use the microphone on Windows
         if: runner.os == 'Windows'
         shell: pwsh

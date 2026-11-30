@@ -1,2 +1,0 @@
-[build]
-command = "flutter config --enable-web && ./tools/prepare-web && flutter build web --release"
